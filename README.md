@@ -4,7 +4,11 @@
 
 **Results website (figures, animations, 3D viewers, explanations):**
 https://jbr-313.github.io/A1-bin-packing/
+## Presentation Video
+- [Watch Presentation Video](https://youtu.be/pypDP-9qwCw)
 
+## My Role & Contribution
+- **Eunhyeok Park (박은혁) — Group A1:** Presentation design, video recording, and project synthesis based on our team's experimental results (`results/summary.md`).
 We solve the **same** randomly generated parcel sets with several algorithms ("recipes")
 and measure how **runtime** and **solution quality** split apart as the input size *n* grows —
 first for 1D bin packing, then for 3D packing with real loading rules, and finally for
